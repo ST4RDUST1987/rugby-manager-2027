@@ -1,0 +1,86 @@
+[
+ {
+  "nom": "1-3-3-1",
+  "desc": "Deux cellules de trois avants au milieu, un avant mobile dans chaque couloir.",
+  "pour": [
+   "Équilibre entre densité au centre et couloirs occupés",
+   "Structure simple et efficace",
+   "Soutien à trois sur les rucks centraux"
+  ],
+  "contre": [
+   "Points d'impact prévisibles",
+   "Gros volume de course des deux avants isolés",
+   "Soutien parfois tardif dans les couloirs"
+  ]
+ },
+ {
+  "nom": "2-4-2",
+  "desc": "Un bloc central de quatre avants encadré par deux blocs de deux.",
+  "pour": [
+   "Très forte percussion au centre",
+   "Cellules de deux rapides dans les couloirs",
+   "Nombreuses options de passes courtes"
+  ],
+  "contre": [
+   "Système complexe et énergivore",
+   "Risque d'embouteillage au centre",
+   "Replacement lourd des paires"
+  ]
+ },
+ {
+  "nom": "1-3-2-2",
+  "desc": "Un avant d'un côté, un bloc de trois au centre, puis deux paires vers l'autre côté.",
+  "pour": [
+   "Surnombre vers le côté fort",
+   "Point d'ancrage puissant au centre",
+   "Transition facile vers l'aile"
+  ],
+  "contre": [
+   "Un côté tenu par un seul avant",
+   "Communication exigeante",
+   "Structure moins intuitive"
+  ]
+ },
+ {
+  "nom": "3-3-2",
+  "desc": "Deux blocs de trois et un bloc de deux, avec de la densité dans l'axe.",
+  "pour": [
+   "Impact maximal dans les collisions",
+   "Ballon bien conservé dans les rucks",
+   "Idéal pour la domination frontale"
+  ],
+  "contre": [
+   "Un couloir sans avant",
+   "Replacements très physiques",
+   "Vulnérable aux défenses qui coulissent"
+  ]
+ },
+ {
+  "nom": "1-2-2-2-1",
+  "desc": "Cinq cellules : un avant par couloir et trois paires au centre.",
+  "pour": [
+   "Brouille la lecture de la défense",
+   "Jeu rapide d'évitement et de leurres",
+   "Efforts répartis sur de petits groupes"
+  ],
+  "contre": [
+   "Soutien à deux : risque de grattage",
+   "Précision technique élevée",
+   "Peu adapté à la pluie"
+  ]
+ },
+ {
+  "nom": "2-2-2-2",
+  "desc": "Quatre paires d'avants réparties sur toute la largeur.",
+  "pour": [
+   "Largeur occupée de façon homogène",
+   "Un duo prêt dans chaque couloir",
+   "Menace constante au large"
+  ],
+  "contre": [
+   "Manque de densité face à une défense agressive",
+   "Condition physique indispensable",
+   "Difficile quand les rucks ralentissent"
+  ]
+ }
+]

@@ -1,0 +1,394 @@
+{
+"LOU": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 44.3
+},
+"UBB": {
+"centre": 5,
+"formation": 5,
+"medical": 5,
+"echauffement": 4,
+"budget": 41.7
+},
+"Racing 92": {
+"centre": 4,
+"formation": 4,
+"medical": 5,
+"echauffement": 5,
+"budget": 26
+},
+"Stade Français Paris": {
+"centre": 3,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 42.6
+},
+"ASM Clermont": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 3,
+"budget": 38.2
+},
+"Stade Toulousain": {
+"centre": 4,
+"formation": 5,
+"medical": 5,
+"echauffement": 4,
+"budget": 60.3
+},
+"La Rochelle": {
+"centre": 5,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 40.1
+},
+"RC Toulon": {
+"centre": 5,
+"formation": 4,
+"medical": 5,
+"echauffement": 4,
+"budget": 40.1
+},
+"Montpellier Herault Rugby": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 33.3
+},
+"Section Paloise": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 33.9
+},
+"USA Perpignan": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 23.5
+},
+"Aviron Bayonnais": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 3,
+"budget": 30.7
+},
+"Castres Olympique": {
+"centre": 4,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 27.9
+},
+"Rugby Club Vannes": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 26.9
+},
+"FC Grenoble": {
+"centre": 3,
+"formation": 4,
+"medical": 3,
+"echauffement": 3,
+"budget": 13.6
+},
+"AS Béziers Hérault": {
+"centre": 3,
+"formation": 4,
+"medical": 3,
+"echauffement": 3,
+"budget": 10.4
+},
+"CA Brive": {
+"centre": 4,
+"formation": 4,
+"medical": 3,
+"echauffement": 3,
+"budget": 19.8
+},
+"Valence Romans Drôme Rugby": {
+"centre": 3,
+"formation": 2,
+"medical": 3,
+"echauffement": 3,
+"budget": 9.7
+},
+"Sporting Union Agen": {
+"centre": 3,
+"formation": 4,
+"medical": 3,
+"echauffement": 3,
+"budget": 11.1
+},
+"Biarritz Olympique": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 12.1
+},
+"Nissa Rugby": {
+"centre": 3,
+"formation": 2,
+"medical": 3,
+"echauffement": 2,
+"budget": 10.7
+},
+"RC Narbonne": {
+"centre": 2,
+"formation": 3,
+"medical": 2,
+"echauffement": 3,
+"budget": 6.7
+},
+"Oyonnax Rugby": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 12.2
+},
+"US Montauban": {
+"centre": 3,
+"formation": 2,
+"medical": 3,
+"echauffement": 3,
+"budget": 12.3
+},
+"Soyaux-Angoulême XV Charente": {
+"centre": 2,
+"formation": 3,
+"medical": 2,
+"echauffement": 2,
+"budget": 8.9
+},
+"Provence Rugby": {
+"centre": 4,
+"formation": 3,
+"medical": 4,
+"echauffement": 3,
+"budget": 18
+},
+"Stade Aurillacois": {
+"centre": 2,
+"formation": 4,
+"medical": 2,
+"echauffement": 2,
+"budget": 6.3
+},
+"US Dax": {
+"centre": 2,
+"formation": 2,
+"medical": 2,
+"echauffement": 2,
+"budget": 6.5
+},
+"USON Nevers": {
+"centre": 4,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 14.5
+},
+"US Colomiers": {
+"centre": 3,
+"formation": 4,
+"medical": 3,
+"echauffement": 3,
+"budget": 9
+},
+"Lions": {
+"centre": 3,
+"formation": 4,
+"medical": 3,
+"echauffement": 4,
+"budget": 10
+},
+"Stormers": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 11
+},
+"Sharks": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 12
+},
+"Bulls": {
+"centre": 4,
+"formation": 5,
+"medical": 4,
+"echauffement": 4,
+"budget": 11.5
+},
+"Leinster": {
+"centre": 5,
+"formation": 5,
+"medical": 5,
+"echauffement": 4,
+"budget": 28
+},
+"Munster": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 20
+},
+"Ulster": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 3,
+"budget": 18
+},
+"Scarlets": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 4,
+"budget": 11.5
+},
+"Cardiff Rugby": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 12.5
+},
+"Connacht": {
+"centre": 4,
+"formation": 3,
+"medical": 4,
+"echauffement": 3,
+"budget": 14.5
+},
+"Glasgow Warriors": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 3,
+"budget": 20
+},
+"Dragons": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 11.5
+},
+"Ospreys": {
+"centre": 3,
+"formation": 4,
+"medical": 3,
+"echauffement": 2,
+"budget": 11.5
+},
+"Edinburgh": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 2,
+"budget": 24
+},
+"Benetton": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 4,
+"budget": 13
+},
+"Zebre Parma": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 9
+},
+"Harlequins": {
+"centre": 4,
+"formation": 5,
+"medical": 4,
+"echauffement": 3,
+"budget": 35.3
+},
+"Northampton Saints": {
+"centre": 4,
+"formation": 5,
+"medical": 4,
+"echauffement": 4,
+"budget": 32.3
+},
+"Bath Rugby": {
+"centre": 5,
+"formation": 4,
+"medical": 5,
+"echauffement": 3,
+"budget": 28
+},
+"Saracens": {
+"centre": 4,
+"formation": 5,
+"medical": 5,
+"echauffement": 4,
+"budget": 25.4
+},
+"Leicester Tigers": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 3,
+"budget": 25.2
+},
+"Exeter Chiefs": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 3,
+"budget": 24.1
+},
+"Gloucester Rugby": {
+"centre": 3,
+"formation": 4,
+"medical": 3,
+"echauffement": 3,
+"budget": 15.6
+},
+"Bristol Bears": {
+"centre": 5,
+"formation": 4,
+"medical": 5,
+"echauffement": 4,
+"budget": 13.2
+},
+"Sale Sharks": {
+"centre": 4,
+"formation": 4,
+"medical": 4,
+"echauffement": 3,
+"budget": 11.6
+},
+"Newcastle Falcons": {
+"centre": 3,
+"formation": 3,
+"medical": 3,
+"echauffement": 3,
+"budget": 8.4
+}
+}
